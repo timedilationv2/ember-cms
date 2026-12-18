@@ -1,3 +1,5 @@
+**[Read the Ember operations handbook](https://timedilationv2.github.io/ember-cms/)** · [Markdown and architecture diagram](docs/handbook.md)
+
 # Ember CMS
 
 Ember CMS is a local documentation workspace based on BookStack v26.12.1. This fork adds Ember branding and a macOS launcher. The original BookStack documentation and credits follow below.
