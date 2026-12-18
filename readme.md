@@ -1,16 +1,22 @@
-# Ember CMS · What survives a restart?
+# Ember CMS
 
-**[Try the incident exercise →](https://timedilationv2.github.io/ember-cms/#drill)** · [Inspect the test record](https://timedilationv2.github.io/ember-cms/#results) · [Search and edit a handbook copy](https://timedilationv2.github.io/ember-cms/#book) · [PDF](docs/books/operations/Ember-Handbook.pdf)
+Write a handbook on your Mac, update individual pages and publish a copy your readers can open without installing the CMS.
 
-A writer sees a connection error. Should they reinstall the application? The [startup procedure](https://timedilationv2.github.io/ember-cms/#startup) checks which project owns the data before asking the writer to change anything.
+**[See how Ember works →](https://timedilationv2.github.io/ember-cms/)** · [Browse the book](https://timedilationv2.github.io/ember-cms/#book) · [Download the PDF](docs/books/operations/Ember-Handbook.pdf) · [How I built it](https://timedilationv2.github.io/ember-cms/#build)
 
-On 18 December 2026, stopping both existing containers reproduced a connection refusal. Starting the same containers brought back all three saved article text blocks. This single local test did not cover replacement or backup restoration.
+[![The Ember book with its three pages and export options](docs/ember-book.jpg)](https://timedilationv2.github.io/ember-cms/)
 
-[![Startup checks inside Ember](docs/ember-runbook.jpg)](https://timedilationv2.github.io/ember-cms/#startup)
+## From working notes to a published handbook
 
-### Scope
+1. **Organize.** Create a book for one audience. The [sample handbook](https://timedilationv2.github.io/ember-cms/#book) groups a system explanation, an operating procedure and a test record.
+2. **Write.** Add a page for each task. Save it and reopen it from the book. [Edit a browser copy](https://timedilationv2.github.io/ember-cms/#architecture) to try revisions privately.
+3. **Share.** Export the book as PDF or Markdown. Replace machine-local links before publishing. [See the GitHub edition](docs/books/operations/README.md).
 
-BookStack v26.12.1 provides the CMS. This fork adds Ember branding, a [Mac launcher](Start-Ember.command), [operations handbook](docs/books/operations/README.md) and [interactive case study](https://timedilationv2.github.io/ember-cms/). The incident exercise is simulated. The editor saves revisions in the visitor's browser. The test record describes the separate Docker installation.
+![Editing an article in Ember](docs/ember-author.jpg)
+
+## Implementation
+
+BookStack provides the CMS, editor and export formats. This fork adds Ember branding, a [Mac launcher](Start-Ember.command), the handbook and a searchable public reader. The launcher runs PHP and MariaDB through Docker Compose. The public reader stores demo edits in your browser and never writes to the original database.
 
 ## Run locally on macOS
 
