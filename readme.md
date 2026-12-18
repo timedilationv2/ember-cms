@@ -1,3 +1,25 @@
+# Ember CMS
+
+Ember CMS is a local documentation workspace based on BookStack v26.12.1. This fork adds Ember branding and a macOS launcher. The original BookStack documentation and credits follow below.
+
+## Run locally on macOS
+
+Install Git and Docker Desktop with Compose v2. Start Docker Desktop, then run these commands in Terminal from a writable folder.
+
+```bash
+git clone --branch ember https://github.com/timedilationv2/ember-cms.git
+cd ember-cms
+bash Start-Ember.command
+```
+
+The launcher creates a separate working clone in `EmberLocal/source`. Edit that copy to change the running app. Re-run the launcher to rebuild it. Existing clones are never reset or automatically updated.
+
+The first build downloads dependencies. Once the login page responds, the launcher opens [Ember CMS](http://127.0.0.1:6875/login). Change the initial BookStack administrator password before adding content.
+
+From `EmberLocal`, run `docker compose logs --tail 50 web` to troubleshoot or `docker compose stop` to stop. Keep the generated .env private and back it up with the database and uploads. This setup is for local development only.
+
+---
+
 # BookStack
 
 [![Codeberg release](https://img.shields.io/gitea/v/release/bookstack/bookstack.svg?gitea_url=https://codeberg.org)](https://codeberg.org/bookstack/bookstack/releases/latest)
