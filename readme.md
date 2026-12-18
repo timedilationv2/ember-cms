@@ -1,3 +1,9 @@
+## Original Ember CMS book
+
+[Read the three articles](docs/books/operations/README.md) · [Open PDF](docs/books/operations/Ember-Handbook.pdf)
+
+Follow a page save, diagnose startup failures and review the recorded reload test. Exported from Ember CMS with links adapted for GitHub.
+
 **[Read the Ember operations handbook](https://timedilationv2.github.io/ember-cms/)** · [Markdown and architecture diagram](docs/handbook.md)
 
 # Ember CMS
